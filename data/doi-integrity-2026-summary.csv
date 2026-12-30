@@ -1,0 +1,11 @@
+section,metric_or_discipline,sample_n,total_references,count_primary,pct_primary,count_secondary,pct_secondary,median_value,notes
+experiment_1_discipline,Medicine & Clinical Research,100,1537,1200,78.07%,83,5.40%,10.0,missing_doi=337 (21.93%); publisher_asserted=20.33%; crossref_asserted=79.67%
+experiment_1_discipline,Computer Science & AI,100,3036,2198,72.40%,336,11.07%,24.0,missing_doi=838 (27.60%); publisher_asserted=22.07%; crossref_asserted=77.93%
+experiment_1_discipline,Engineering,100,2678,1969,73.53%,385,14.38%,25.0,missing_doi=709 (26.47%); publisher_asserted=62.57%; crossref_asserted=37.43%
+experiment_1_discipline,Psychology & Behavioral Sciences,100,5727,4530,79.10%,241,4.21%,52.0,missing_doi=1197 (20.90%); publisher_asserted=39.71%; crossref_asserted=60.29%
+experiment_1_discipline,Environmental & Life Sciences,100,7861,7093,90.23%,204,2.60%,72.5,missing_doi=768 (9.77%); publisher_asserted=89.50%; crossref_asserted=10.50%
+experiment_1_total,All 5 Disciplines Combined,500,20839,16990,81.53%,1249,5.99%,32.0,missing_doi=3849 (18.47%); publisher_asserted=59.49%; crossref_asserted=40.51%
+experiment_2_syntax,Corpus-Wide Strict DOI Regex Audit,16990,16990,16234,95.550%,756,4.450%,,unique_dois=16412; unique_malformed=734; trailing_period=0
+experiment_2_handle,Stratified Live doi.org Handle Resolution,200,200,199,99.50%,1,0.50%,385.4ms,other_errors=0 (0.00%)
+experiment_3_ncbi,Biomedical CrossRef DOI -> PMID & PMCID Mapping,100,100,82,82.00%,85,85.00%,,pmid_only=4 (4.00%); unmapped=11 (11.00%); pmc_idconv_pmid=78
+experiment_4_preprints,Preprint -> Version of Record (is-preprint-of),100,100,14,14.00%,86,86.00%,,unlinked_with_other_relations=17

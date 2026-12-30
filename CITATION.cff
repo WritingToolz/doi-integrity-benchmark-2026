@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "DOI & Reference Integrity Benchmark (2026): Live Audit of 20,839 References Across Five Disciplines"
+message: "If you use this benchmark script or dataset in your research, syllabus, or reporting, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "WritingToolz Limited"
+    website: "https://writingtoolz.com"
+    city: "Abuja"
+    country: "NG"
+  - family-names: "Obasi"
+    given-names: "Ifeanyi"
+    affiliation: "WritingToolz Limited"
+  - family-names: "Udeh"
+    given-names: "Chukwuemeka Boniface"
+    affiliation: "WritingToolz Limited"
+  - family-names: "Anyalebechi"
+    given-names: "Ajuruchukwu Victor"
+    affiliation: "WritingToolz Limited"
+version: "1.0.0"
+date-released: "2026-12-30"
+url: "https://writingtoolz.com/research/academic-doi-reference-integrity-2026"
+repository-code: "https://github.com/WritingToolz/doi-integrity-benchmark-2026"
+license: "MIT"
+keywords:
+  - doi
+  - crossref
+  - pubmed
+  - pmcid
+  - bibliometrics
+  - citations
+  - reference-verification
+  - open-science
+  - preprints
+  - research-writing
+abstract: >-
+  Reproducible Python benchmark and open dataset auditing 500 peer-reviewed
+  journal articles (20,839 references across five disciplines), 200 stratified
+  live doi.org handle lookups, 100 clinical PubMed/PMC identifier mappings, and
+  100 CrossRef preprints. Finds 81.53% DOI coverage, 4.45% strict ASCII syntax
+  failures (81.35% driven by hidden Unicode U+2010 hyphens), 0.50% dead live
+  handles, 82.0% clinical PMID mapping, and 14.0% preprint-to-journal linking.

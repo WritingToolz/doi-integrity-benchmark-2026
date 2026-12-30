@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-labelledby="f4-title f4-desc">
+  <title id="f4-title">Preprint links to published journal versions by repository</title>
+  <desc id="f4-desc">Horizontal bar chart showing the share of CrossRef posted-content records with an explicit is-preprint-of link to a published journal Version of Record: ACS 75.0% (3/4), medRxiv 50.0% (2/4), Research Square 36.36% (4/11), AACR 15.38% (2/13), bioRxiv 11.11% (1/9), and SSRN 0.0% (0/26). Overall sample average is 14.0% (14 of 100).</desc>
+
+  <rect width="880" height="440" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="36" y="44" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#0f172a">Preprints linked to a published journal DOI, by server</text>
+  <text x="36" y="68" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#64748b">Share of CrossRef posted-content records (2022–2025) carrying an explicit is-preprint-of link</text>
+
+  <!-- Plot area: x=260..760 (width 500 => 0% to 100%) -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="260" y1="104" x2="260" y2="354"/>
+    <line x1="385" y1="104" x2="385" y2="354"/>
+    <line x1="510" y1="104" x2="510" y2="354"/>
+    <line x1="635" y1="104" x2="635" y2="354"/>
+    <line x1="760" y1="104" x2="760" y2="354"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">
+    <text x="260" y="372">0%</text>
+    <text x="385" y="372">25%</text>
+    <text x="510" y="372">50%</text>
+    <text x="635" y="372">75%</text>
+    <text x="760" y="372">100%</text>
+  </g>
+
+  <!-- Overall avg dashed line: 14% => 260 + 500*0.14 = 330 -->
+  <line x1="330" y1="98" x2="330" y2="356" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="330" y="92" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#0f172a">Overall avg: 14.0%</text>
+
+  <!-- ACS: 75.0% (375px) -->
+  <text x="246" y="132" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0f172a">ACS (n = 4)</text>
+  <rect x="260" y="114" width="500" height="24" rx="6" fill="#f1f5f9"/>
+  <rect x="260" y="114" width="375" height="24" rx="6" fill="#10b981"/>
+  <text x="644" y="131" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#065f46">75.0% (3/4)</text>
+
+  <!-- medRxiv: 50.0% (250px) -->
+  <text x="246" y="172" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0f172a">medRxiv (n = 4)</text>
+  <rect x="260" y="154" width="500" height="24" rx="6" fill="#f1f5f9"/>
+  <rect x="260" y="154" width="250" height="24" rx="6" fill="#10b981"/>
+  <text x="519" y="171" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#065f46">50.0% (2/4)</text>
+
+  <!-- Research Square: 36.36% (181.8px) -->
+  <text x="246" y="212" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Research Square (n = 11)</text>
+  <rect x="260" y="194" width="500" height="24" rx="6" fill="#f1f5f9"/>
+  <rect x="260" y="194" width="181.8" height="24" rx="6" fill="#2563eb"/>
+  <text x="451" y="211" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#1d4ed8">36.4% (4/11)</text>
+
+  <!-- AACR: 15.38% (76.9px) -->
+  <text x="246" y="252" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0f172a">AACR (n = 13)</text>
+  <rect x="260" y="234" width="500" height="24" rx="6" fill="#f1f5f9"/>
+  <rect x="260" y="234" width="76.9" height="24" rx="6" fill="#f59e0b"/>
+  <text x="346" y="251" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#b45309">15.4% (2/13)</text>
+
+  <!-- bioRxiv: 11.11% (55.6px) -->
+  <text x="246" y="292" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0f172a">bioRxiv (n = 9)</text>
+  <rect x="260" y="274" width="500" height="24" rx="6" fill="#f1f5f9"/>
+  <rect x="260" y="274" width="55.6" height="24" rx="6" fill="#f59e0b"/>
+  <text x="325" y="291" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#b45309">11.1% (1/9)</text>
+
+  <!-- SSRN: 0.0% -->
+  <text x="246" y="332" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0f172a">SSRN (n = 26)</text>
+  <rect x="260" y="314" width="500" height="24" rx="6" fill="#f1f5f9"/>
+  <rect x="260" y="314" width="3" height="24" rx="1.5" fill="#e11d48"/>
+  <text x="272" y="331" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#be123c">0.0% (0/26)</text>
+
+  <line x1="36" y1="392" x2="844" y2="392" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="36" y="414" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#64748b">Small server counts shown explicitly; 72/100 records carried subtype "preprint". Source: CrossRef API (Dec 29, 2026).</text>
+  <text x="844" y="414" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">WritingToolz Research &amp; Data</text>
+</svg>

@@ -1,0 +1,738 @@
+{
+  "schema_version": "1.0.0",
+  "study_slug": "academic-doi-reference-integrity-2026",
+  "metadata": {
+    "title": "Academic DOI & Reference Integrity Benchmark (2026)",
+    "organization": "WritingToolz Limited",
+    "benchmark_date": "2026-12-29",
+    "collected_at_utc": "2026-12-29T23:15:17Z",
+    "runtime_seconds": 98.54,
+    "script": "SEO/research/run_doi_integrity_benchmark.py",
+    "user_agent": "WritingToolz-Research-Benchmark/1.0 (https://writingtoolz.com/research; mailto:contact@writingtoolz.com)",
+    "apis_queried": [
+      "https://api.crossref.org/works",
+      "https://doi.org/api/handles/{doi}",
+      "https://www.ncbi.nlm.nih.gov/pmc/utils/idconv/v1.0/",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+    ]
+  },
+  "experiments": {
+    "experiment_1_cross_discipline_coverage": {
+      "name": "Cross-Discipline Reference DOI Coverage",
+      "source_api": "CrossRef REST API (/works)",
+      "filter": "type:journal-article,has-references:true,from-pub-date:2020-01-01",
+      "totals": {
+        "articles_sampled": 500,
+        "articles_with_reference_array": 500,
+        "total_references": 20839,
+        "references_with_doi": 16990,
+        "references_missing_doi": 3849,
+        "doi_coverage_pct": 81.53,
+        "missing_doi_pct": 18.47,
+        "purely_unstructured_references": 1249,
+        "purely_unstructured_pct": 5.99,
+        "doi_asserted_by_publisher": 10108,
+        "doi_asserted_by_publisher_pct_of_dois": 59.49,
+        "doi_asserted_by_publisher_pct_of_all_refs": 48.51,
+        "doi_asserted_by_crossref": 6882,
+        "doi_asserted_by_crossref_pct_of_dois": 40.51,
+        "doi_asserted_by_crossref_pct_of_all_refs": 33.02,
+        "doi_asserted_by_other": 0,
+        "median_references_per_paper": 32.0,
+        "mean_references_per_paper": 41.68,
+        "min_references_per_paper": 1,
+        "max_references_per_paper": 298,
+        "publication_year_distribution": {
+          "2020": 65,
+          "2021": 60,
+          "2022": 47,
+          "2023": 59,
+          "2024": 71,
+          "2025": 98,
+          "2026": 95,
+          "2027": 5
+        }
+      },
+      "definitions": {
+        "purely_unstructured": "Reference entry lacking a non-empty DOI AND lacking all three structured core fields ('author', 'article-title', 'journal-title') while containing a non-empty 'unstructured' string."
+      },
+      "by_discipline": [
+        {
+          "id": "medicine_clinical",
+          "discipline": "Medicine & Clinical Research",
+          "query": "clinical medicine",
+          "articles_sampled": 100,
+          "articles_with_reference_array": 100,
+          "total_references": 1537,
+          "references_with_doi": 1200,
+          "references_missing_doi": 337,
+          "doi_coverage_pct": 78.07,
+          "missing_doi_pct": 21.93,
+          "purely_unstructured_references": 83,
+          "purely_unstructured_pct": 5.4,
+          "doi_asserted_by_publisher": 244,
+          "doi_asserted_by_publisher_pct_of_dois": 20.33,
+          "doi_asserted_by_publisher_pct_of_all_refs": 15.88,
+          "doi_asserted_by_crossref": 956,
+          "doi_asserted_by_crossref_pct_of_dois": 79.67,
+          "doi_asserted_by_crossref_pct_of_all_refs": 62.2,
+          "doi_asserted_by_other": 0,
+          "median_references_per_paper": 10.0,
+          "mean_references_per_paper": 15.37,
+          "sample_articles": [
+            {
+              "doi": "10.7861/clinmed.let.20.4.5",
+              "title": "DNACPR decisions",
+              "journal": "Clinical Medicine",
+              "year": 2020,
+              "reference_count": 4
+            },
+            {
+              "doi": "10.1002/ctm2.135",
+              "title": "New strategies of clinical precision medicine",
+              "journal": "Clinical and Translational Medicine",
+              "year": 2022,
+              "reference_count": 15
+            },
+            {
+              "doi": "10.7861/clinmed.ed.20.6.1",
+              "title": "Rarely pure and never simple: interpreting investigation results in the clinical context",
+              "journal": "Clinical Medicine",
+              "year": 2020,
+              "reference_count": 11
+            }
+          ]
+        },
+        {
+          "id": "computer_science_ai",
+          "discipline": "Computer Science & AI",
+          "query": "computer science machine learning",
+          "articles_sampled": 100,
+          "articles_with_reference_array": 100,
+          "total_references": 3036,
+          "references_with_doi": 2198,
+          "references_missing_doi": 838,
+          "doi_coverage_pct": 72.4,
+          "missing_doi_pct": 27.6,
+          "purely_unstructured_references": 336,
+          "purely_unstructured_pct": 11.07,
+          "doi_asserted_by_publisher": 485,
+          "doi_asserted_by_publisher_pct_of_dois": 22.07,
+          "doi_asserted_by_publisher_pct_of_all_refs": 15.97,
+          "doi_asserted_by_crossref": 1713,
+          "doi_asserted_by_crossref_pct_of_dois": 77.93,
+          "doi_asserted_by_crossref_pct_of_all_refs": 56.42,
+          "doi_asserted_by_other": 0,
+          "median_references_per_paper": 24.0,
+          "mean_references_per_paper": 30.36,
+          "sample_articles": [
+            {
+              "doi": "10.1016/j.procs.2024.04.151",
+              "title": "Machine Learning Model for Applicability of Hybrid Learning in Practical Laboratory",
+              "journal": "Procedia Computer Science",
+              "year": 2024,
+              "reference_count": 15
+            },
+            {
+              "doi": "10.1016/j.procs.2025.04.096",
+              "title": "Prediction of Student Performance in E-Learning Environment using Machine Learning Techniques",
+              "journal": "Procedia Computer Science",
+              "year": 2025,
+              "reference_count": 23
+            },
+            {
+              "doi": "10.1016/j.procs.2026.08.137",
+              "title": "Pricing Emissions in the Arctic Region: Machine Learning Perspective",
+              "journal": "Procedia Computer Science",
+              "year": 2026,
+              "reference_count": 37
+            }
+          ]
+        },
+        {
+          "id": "engineering",
+          "discipline": "Engineering",
+          "query": "mechanical electrical engineering",
+          "articles_sampled": 100,
+          "articles_with_reference_array": 100,
+          "total_references": 2678,
+          "references_with_doi": 1969,
+          "references_missing_doi": 709,
+          "doi_coverage_pct": 73.53,
+          "missing_doi_pct": 26.47,
+          "purely_unstructured_references": 385,
+          "purely_unstructured_pct": 14.38,
+          "doi_asserted_by_publisher": 1232,
+          "doi_asserted_by_publisher_pct_of_dois": 62.57,
+          "doi_asserted_by_publisher_pct_of_all_refs": 46.0,
+          "doi_asserted_by_crossref": 737,
+          "doi_asserted_by_crossref_pct_of_dois": 37.43,
+          "doi_asserted_by_crossref_pct_of_all_refs": 27.52,
+          "doi_asserted_by_other": 0,
+          "median_references_per_paper": 25.0,
+          "mean_references_per_paper": 26.78,
+          "sample_articles": [
+            {
+              "doi": "10.24425/aee.2021.136064",
+              "title": "Influence of thermal-mechanical stress on the insulation system of a low voltage electrical machine",
+              "journal": "Archives of Electrical Engineering",
+              "year": 2021,
+              "reference_count": 1
+            },
+            {
+              "doi": "10.1109/access.2026.3665912",
+              "title": "FWEDBO: A Multi-Strategy Intensified Dung Beetle Optimizer for Global Optimization and 3D UAV Path Planning",
+              "journal": "IEEE Access",
+              "year": 2026,
+              "reference_count": 48
+            },
+            {
+              "doi": "10.3389/fmech.2020.00036",
+              "title": "A Multiscale Theoretical Analysis of the Mechanical, Thermal, and Electrical Characteristics of Rough Contact Interfaces Demonstrating Fract",
+              "journal": "Frontiers in Mechanical Engineering",
+              "year": 2020,
+              "reference_count": 75
+            }
+          ]
+        },
+        {
+          "id": "psychology_behavioral",
+          "discipline": "Psychology & Behavioral Sciences",
+          "query": "psychology cognitive behavioral",
+          "articles_sampled": 100,
+          "articles_with_reference_array": 100,
+          "total_references": 5727,
+          "references_with_doi": 4530,
+          "references_missing_doi": 1197,
+          "doi_coverage_pct": 79.1,
+          "missing_doi_pct": 20.9,
+          "purely_unstructured_references": 241,
+          "purely_unstructured_pct": 4.21,
+          "doi_asserted_by_publisher": 1799,
+          "doi_asserted_by_publisher_pct_of_dois": 39.71,
+          "doi_asserted_by_publisher_pct_of_all_refs": 31.41,
+          "doi_asserted_by_crossref": 2731,
+          "doi_asserted_by_crossref_pct_of_dois": 60.29,
+          "doi_asserted_by_crossref_pct_of_all_refs": 47.69,
+          "doi_asserted_by_other": 0,
+          "median_references_per_paper": 52.0,
+          "mean_references_per_paper": 57.27,
+          "sample_articles": [
+            {
+              "doi": "10.1016/j.cbpra.2025.04.001",
+              "title": "Charting a New Frontier: Integrating Cognitive Behavioral Therapy Approaches with 3,4-methylenedioxymethamphetamine",
+              "journal": "Cognitive and Behavioral Practice",
+              "year": 2025,
+              "reference_count": 45
+            },
+            {
+              "doi": "10.1016/j.copsyc.2026.102323",
+              "title": "Cognitive-behavioral treatment of gender dysphoria in youth: Opportunities, challenges, and responsibilities",
+              "journal": "Current Opinion in Psychology",
+              "year": 2026,
+              "reference_count": 46
+            },
+            {
+              "doi": "10.1016/j.cbpra.2022.01.005",
+              "title": "Acceptance and Defusion",
+              "journal": "Cognitive and Behavioral Practice",
+              "year": 2022,
+              "reference_count": 22
+            }
+          ]
+        },
+        {
+          "id": "environmental_life",
+          "discipline": "Environmental & Life Sciences",
+          "query": "environmental ecology biology",
+          "articles_sampled": 100,
+          "articles_with_reference_array": 100,
+          "total_references": 7861,
+          "references_with_doi": 7093,
+          "references_missing_doi": 768,
+          "doi_coverage_pct": 90.23,
+          "missing_doi_pct": 9.77,
+          "purely_unstructured_references": 204,
+          "purely_unstructured_pct": 2.6,
+          "doi_asserted_by_publisher": 6348,
+          "doi_asserted_by_publisher_pct_of_dois": 89.5,
+          "doi_asserted_by_publisher_pct_of_all_refs": 80.75,
+          "doi_asserted_by_crossref": 745,
+          "doi_asserted_by_crossref_pct_of_dois": 10.5,
+          "doi_asserted_by_crossref_pct_of_all_refs": 9.48,
+          "doi_asserted_by_other": 0,
+          "median_references_per_paper": 72.5,
+          "mean_references_per_paper": 78.61,
+          "sample_articles": [
+            {
+              "doi": "10.1111/1365-2745.13471",
+              "title": "Demographic back‐casting reveals that subtle dimensions of climate change have strong effects on population viability",
+              "journal": "Journal of Ecology",
+              "year": 2020,
+              "reference_count": 71
+            },
+            {
+              "doi": "10.1111/ele.14477",
+              "title": "Meta‐analytical evidence for frequency‐dependent selection across the tree of life",
+              "journal": "Ecology Letters",
+              "year": 2024,
+              "reference_count": 90
+            },
+            {
+              "doi": "10.1111/1365-2745.14097",
+              "title": "Fragmentation disrupts microbial effects on native plant community productivity",
+              "journal": "Journal of Ecology",
+              "year": 2023,
+              "reference_count": 97
+            }
+          ]
+        }
+      ]
+    },
+    "experiment_2_handle_resolution_and_syntax": {
+      "name": "Live doi.org Handle Resolution & Corpus Syntax Audit",
+      "source_api": "doi.org Handle System REST API (/api/handles/{doi})",
+      "strict_regex": "^10\\.\\d{4,9}/[-._;()/:A-Za-z0-9]+$",
+      "corpus_syntax_audit": {
+        "total_cited_doi_occurrences": 16990,
+        "unique_cited_dois": 16412,
+        "valid_syntax_occurrences": 16234,
+        "malformed_syntax_occurrences": 756,
+        "malformed_syntax_pct": 4.45,
+        "unique_malformed_dois": 734,
+        "unique_malformed_pct": 4.472,
+        "trailing_period_occurrences": 0,
+        "trailing_period_pct": 0.0,
+        "malformed_reason_breakdown": {
+          "disallowed_suffix_characters": 141,
+          "non_ascii_characters": 615
+        },
+        "malformed_examples": [
+          {
+            "doi": "10.1002/(sici)1096-8628(19970905)71:4<397::aid-ajmg5>3.0.co;2-r",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "disallowed_suffix_characters"
+          },
+          {
+            "doi": "10.1038/s41392‐022‐00960‐w",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1038/s41586‐021‐03950‐0",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1038/s41586‐020‐03182‐8",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1038/s41586‐021‐03223‐w",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1038/s41586‐022‐05495‐2",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1038/s41586‐023‐06812‐z",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1186/s40169‐017‐0150‐9",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1038/s41576‐020‐0258‐4",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1038/s41587‐022‐01455‐3",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1038/s41586‐023‐06884‐x",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          },
+          {
+            "doi": "10.1038/s41586‐023‐07011‐6",
+            "discipline": "Medicine & Clinical Research",
+            "reason": "non_ascii_characters"
+          }
+        ]
+      },
+      "live_handle_audit": {
+        "sample_size": 200,
+        "per_discipline_target": 40,
+        "sampling_method": "Deterministic SHA-256 hash sort (seed='writingtoolz-doi-integrity-2026-v1'), 40 unique DOIs per discipline",
+        "elapsed_seconds": 20.19,
+        "resolved_code_1": 199,
+        "resolved_pct": 99.5,
+        "not_found_code_100": 1,
+        "not_found_pct": 0.5,
+        "other_error_or_timeout": 0,
+        "other_error_pct": 0.0,
+        "malformed_in_sample": 1,
+        "median_latency_ms": 385.4,
+        "by_discipline": [
+          {
+            "discipline": "Medicine & Clinical Research",
+            "tested": 40,
+            "resolved_code_1": 40,
+            "resolved_pct": 100.0,
+            "not_found_code_100": 0,
+            "not_found_pct": 0.0,
+            "other_errors": 0,
+            "other_errors_pct": 0.0
+          },
+          {
+            "discipline": "Computer Science & AI",
+            "tested": 40,
+            "resolved_code_1": 40,
+            "resolved_pct": 100.0,
+            "not_found_code_100": 0,
+            "not_found_pct": 0.0,
+            "other_errors": 0,
+            "other_errors_pct": 0.0
+          },
+          {
+            "discipline": "Engineering",
+            "tested": 40,
+            "resolved_code_1": 40,
+            "resolved_pct": 100.0,
+            "not_found_code_100": 0,
+            "not_found_pct": 0.0,
+            "other_errors": 0,
+            "other_errors_pct": 0.0
+          },
+          {
+            "discipline": "Psychology & Behavioral Sciences",
+            "tested": 40,
+            "resolved_code_1": 39,
+            "resolved_pct": 97.5,
+            "not_found_code_100": 1,
+            "not_found_pct": 2.5,
+            "other_errors": 0,
+            "other_errors_pct": 0.0
+          },
+          {
+            "discipline": "Environmental & Life Sciences",
+            "tested": 40,
+            "resolved_code_1": 40,
+            "resolved_pct": 100.0,
+            "not_found_code_100": 0,
+            "not_found_pct": 0.0,
+            "other_errors": 0,
+            "other_errors_pct": 0.0
+          }
+        ],
+        "dead_or_unresolvable_examples": [
+          {
+            "doi": "10.1146/annurev-publhealth040119-094017",
+            "discipline": "Psychology & Behavioral Sciences",
+            "response_code": 100,
+            "http_status": 404,
+            "regex_valid": true
+          }
+        ],
+        "sample_valid_examples": [
+          {
+            "doi": "10.1128/CVI.00211-16",
+            "discipline": "Medicine & Clinical Research",
+            "response_code": 1
+          },
+          {
+            "doi": "10.3389/fnhum.2019.00049",
+            "discipline": "Medicine & Clinical Research",
+            "response_code": 1
+          },
+          {
+            "doi": "10.1002/ctm2.347",
+            "discipline": "Medicine & Clinical Research",
+            "response_code": 1
+          },
+          {
+            "doi": "10.1371/journal.pmed.1002152",
+            "discipline": "Medicine & Clinical Research",
+            "response_code": 1
+          },
+          {
+            "doi": "10.1128/JCM.00164-09",
+            "discipline": "Medicine & Clinical Research",
+            "response_code": 1
+          }
+        ]
+      }
+    },
+    "experiment_3_biomedical_pmid_pmcid_gap": {
+      "name": "Biomedical CrossRef DOI to PubMed (PMID) & PMC (PMCID) Identifier Gap",
+      "source_apis": [
+        "NCBI PMC ID Converter API (idconv/v1.0 -> pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/)",
+        "NCBI PubMed E-utilities (esearch.fcgi + esummary.fcgi)"
+      ],
+      "sample_size": 100,
+      "mapped_to_pmid": 82,
+      "mapped_to_pmid_pct": 82.0,
+      "mapped_to_pmcid": 85,
+      "mapped_to_pmcid_pct": 85.0,
+      "mapped_to_both_pmid_and_pmcid": 78,
+      "mapped_to_both_pct": 78.0,
+      "pmid_only_no_pmcid": 4,
+      "pmid_only_no_pmcid_pct": 4.0,
+      "pmcid_only_no_pmid": 7,
+      "unmapped_no_pmid_no_pmcid": 11,
+      "unmapped_pct": 11.0,
+      "pmc_idconv_api_only_pmid": 78,
+      "pmc_idconv_api_only_pmid_pct": 78.0,
+      "pmc_idconv_api_only_pmcid": 85,
+      "pmc_idconv_api_only_pmcid_pct": 85.0,
+      "examples_both_mapped": [
+        {
+          "doi": "10.7861/clinmed.let.20.4.5",
+          "pmid": "32675167",
+          "pmcid": "PMC7385800"
+        },
+        {
+          "doi": "10.1002/ctm2.135",
+          "pmid": "35230750",
+          "pmcid": "PMC8886635"
+        },
+        {
+          "doi": "10.7861/clinmed.ed.20.6.1",
+          "pmid": "33199314",
+          "pmcid": "PMC7687315"
+        },
+        {
+          "doi": "10.7861/clinmed.let.21.4.1",
+          "pmid": "35192492",
+          "pmcid": "PMC8313188"
+        },
+        {
+          "doi": "10.7861/clinmed.2023-ga2",
+          "pmid": "38065609",
+          "pmcid": "PMC11298501"
+        }
+      ],
+      "examples_pmid_only": [
+        {
+          "doi": "10.1016/j.clinme.2024.100257",
+          "pmid": "39427768",
+          "pmcid": null
+        },
+        {
+          "doi": "10.1007/s00586-025-09366-y",
+          "pmid": "40952500",
+          "pmcid": null
+        },
+        {
+          "doi": "10.1016/j.clinph.2025.2110967",
+          "pmid": "40845409",
+          "pmcid": null
+        },
+        {
+          "doi": "10.1016/j.carrev.2023.06.012",
+          "pmid": "37380504",
+          "pmcid": null
+        }
+      ],
+      "examples_unmapped": [
+        "10.18786/2072-0505-2021-49-067",
+        "10.1016/j.ctmp.2024.200152",
+        "10.1016/j.ctmp.2025.200251",
+        "10.56082/annalsarscimed.2025.1.69",
+        "10.1016/j.mpmed.2026.04.008"
+      ]
+    },
+    "experiment_4_preprint_vor_linking": {
+      "name": "Preprint-to-Published Version-of-Record (is-preprint-of) Linking",
+      "source_api": "CrossRef REST API (/works)",
+      "filter": "type:posted-content,from-pub-date:2022-01-01,until-pub-date:2025-12-31",
+      "sample_size": 100,
+      "linked_to_vor": 14,
+      "linked_to_vor_pct": 14.0,
+      "unlinked_preprints": 86,
+      "unlinked_preprints_pct": 86.0,
+      "unlinked_with_other_relations": 17,
+      "subtype_distribution": {
+        "other": 26,
+        "preprint": 72,
+        "blog": 1,
+        "dissertation": 1
+      },
+      "by_year": [
+        {
+          "year": 2022,
+          "total": 16,
+          "linked_vor": 1,
+          "linked_pct": 6.25
+        },
+        {
+          "year": 2023,
+          "total": 31,
+          "linked_vor": 6,
+          "linked_pct": 19.35
+        },
+        {
+          "year": 2024,
+          "total": 21,
+          "linked_vor": 3,
+          "linked_pct": 14.29
+        },
+        {
+          "year": 2025,
+          "total": 32,
+          "linked_vor": 4,
+          "linked_pct": 12.5
+        }
+      ],
+      "top_repositories": [
+        {
+          "server": "SSRN",
+          "total": 26,
+          "linked_vor": 0,
+          "linked_pct": 0.0
+        },
+        {
+          "server": "American Association for Cancer Research",
+          "total": 13,
+          "linked_vor": 2,
+          "linked_pct": 15.38
+        },
+        {
+          "server": "Research Square",
+          "total": 11,
+          "linked_vor": 4,
+          "linked_pct": 36.36
+        },
+        {
+          "server": "bioRxiv",
+          "total": 9,
+          "linked_vor": 1,
+          "linked_pct": 11.11
+        },
+        {
+          "server": "oral",
+          "total": 6,
+          "linked_vor": 0,
+          "linked_pct": 0.0
+        },
+        {
+          "server": "Article",
+          "total": 5,
+          "linked_vor": 0,
+          "linked_pct": 0.0
+        },
+        {
+          "server": "American Chemical Society (ACS)",
+          "total": 4,
+          "linked_vor": 3,
+          "linked_pct": 75.0
+        },
+        {
+          "server": "medRxiv",
+          "total": 4,
+          "linked_vor": 2,
+          "linked_pct": 50.0
+        },
+        {
+          "server": "Open Science Framework",
+          "total": 3,
+          "linked_vor": 0,
+          "linked_pct": 0.0
+        },
+        {
+          "server": "eLife",
+          "total": 3,
+          "linked_vor": 0,
+          "linked_pct": 0.0
+        }
+      ],
+      "linked_examples": [
+        {
+          "preprint_doi": "10.1158/0008-5472.c.8165976",
+          "vor_doi": "10.1158/0008-5472.CAN-21-2609",
+          "server": "American Association for Cancer Research",
+          "year": 2025,
+          "title": "Data from Differential Kinase Activity Across Prostate Tumor Compartments Defines Sensitivity to Target Inhibition"
+        },
+        {
+          "preprint_doi": "10.1101/2023.03.30.23287948",
+          "vor_doi": "10.1016/j.gim.2023.101029",
+          "server": "medRxiv",
+          "year": 2023,
+          "title": "Towards robust clinical genome interpretation: developing a consistent terminology to characterize disease-gene relation"
+        },
+        {
+          "preprint_doi": "10.5194/gmd-2022-263",
+          "vor_doi": "10.5194/gmd-16-6857-2023",
+          "server": "Climate and Earth system modeling",
+          "year": 2023,
+          "title": "A Sub-Grid Parameterization Scheme for Topographic Vertical Motion in CAM5-SE"
+        },
+        {
+          "preprint_doi": "10.1158/1940-6207.c.6547199.v1",
+          "vor_doi": "10.1158/1940-6207.CAPR-20-0103",
+          "server": "American Association for Cancer Research",
+          "year": 2023,
+          "title": "Data from Effect of Antibiotics on Gut and Vaginal Microbiomes Associated with Cervical Cancer Development in Mice"
+        },
+        {
+          "preprint_doi": "10.21203/rs.3.rs-2393488/v1",
+          "vor_doi": "10.1186/s12912-023-01441-3",
+          "server": "Research Square",
+          "year": 2023,
+          "title": "Implementing a nurse-delivered cognitive behavioural therapy intervention to reduce the impact of hot flushes/night swea"
+        },
+        {
+          "preprint_doi": "10.21203/rs.3.rs-4138291/v1",
+          "vor_doi": "10.1186/s40793-024-00602-4",
+          "server": "Research Square",
+          "year": 2024,
+          "title": "Oak seedling microbiome assembly under climate warming and drought"
+        }
+      ],
+      "unlinked_examples": [
+        {
+          "preprint_doi": "10.64628/aam.qewkdwhms",
+          "server": "Article",
+          "year": 2024,
+          "title": "Flexible fitness: How moms can blend movement and motherhood for mental well-being"
+        },
+        {
+          "preprint_doi": "10.5194/egusphere-egu24-3331",
+          "server": "oral",
+          "year": 2025,
+          "title": "Earthquake Coda Magnitude with Distributed Acoustic Sensing at Ridgecrest, California"
+        },
+        {
+          "preprint_doi": "10.64628/aaj.fjxneapxt",
+          "server": "Article",
+          "year": 2023,
+          "title": "South Africa’s wage gap is huge: why companies should report what CEOs and workers earn"
+        },
+        {
+          "preprint_doi": "10.1158/0008-5472.22377525.v1",
+          "server": "American Association for Cancer Research",
+          "year": 2023,
+          "title": "Supplementary Figure 1 from Sprouty2 Association with B-Raf Is Regulated by Phosphorylation and Kinase Conformation"
+        },
+        {
+          "preprint_doi": "10.2139/ssrn.4903438",
+          "server": "SSRN",
+          "year": 2024,
+          "title": "Gsa: A Parameter-Free and Scale-Aware Attention for Real-Time Dense Object Detection"
+        }
+      ]
+    }
+  }
+}
