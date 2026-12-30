@@ -1,7 +1,10 @@
 # 2026 DOI & Reference Integrity Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25814184.svg)](https://doi.org/10.5281/zenodo.25814184) [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE) [![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Reproducible Python benchmark and open dataset auditing **500 peer-reviewed journal articles (20,839 references across five disciplines)**, **200 stratified live `doi.org` handles**, **100 clinical PubMed/PMC identifier mappings**, and **100 CrossRef preprints** against public scholarly registries.
 
+- **Archival DOI (Zenodo / CERN):** [10.5281/zenodo.25814184](https://doi.org/10.5281/zenodo.25814184) ([Zenodo record](https://zenodo.org/records/25814184))
 - **Full Interactive Study & Analysis:** [WritingToolz Research & Data — 2026 DOI & Reference Integrity Study](https://writingtoolz.com/research/academic-doi-reference-integrity-2026)
 - **Live Browser DOI Checker:** [WritingToolz DOI Verifier](https://writingtoolz.com/citations/doi-verifier)
 - **In-Text & Bibliography Audit:** [WritingToolz Citation Verifier](https://writingtoolz.com/citations/citation-verifier)
@@ -55,16 +58,18 @@ python run_doi_integrity_benchmark.py
 ## How to Cite
 
 ### APA 7th
-> WritingToolz Limited. (2026). *DOI & Reference Integrity Benchmark (2026): Live Audit of 20,839 References Across Five Disciplines*. WritingToolz Research. https://writingtoolz.com/research/academic-doi-reference-integrity-2026
+> WritingToolz Limited. (2026). *DOI & Reference Integrity Benchmark (2026): Live Audit of 20,839 References Across Five Disciplines* (Version 1.0.0) [Data set]. Zenodo / WritingToolz Research. https://doi.org/10.5281/zenodo.25814184
 
 ### BibTeX
 ```bibtex
-@techreport{writingtoolz2026doi,
+@dataset{writingtoolz2026doi,
   author      = {{WritingToolz Limited}},
   title       = {DOI \& Reference Integrity Benchmark (2026): Live Audit of 20,839 References Across Five Disciplines},
-  institution = {WritingToolz Research},
+  publisher   = {Zenodo / WritingToolz Research},
+  version     = {1.0.0},
   year        = {2026},
   month       = dec,
+  doi         = {10.5281/zenodo.25814184},
   url         = {https://writingtoolz.com/research/academic-doi-reference-integrity-2026}
 }
 ```

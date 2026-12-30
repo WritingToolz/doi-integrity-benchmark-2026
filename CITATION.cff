@@ -17,6 +17,7 @@ authors:
     given-names: "Ajuruchukwu Victor"
     affiliation: "WritingToolz Limited"
 version: "1.0.0"
+doi: "10.5281/zenodo.25814184"
 date-released: "2026-12-30"
 url: "https://writingtoolz.com/research/academic-doi-reference-integrity-2026"
 repository-code: "https://github.com/WritingToolz/doi-integrity-benchmark-2026"
